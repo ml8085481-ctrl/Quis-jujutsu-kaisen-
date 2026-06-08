@@ -1,0 +1,247 @@
+programa {
+  funcao inicio() {
+    inteiro opcao
+    inteiro acertos , erros , pontos
+    cadeia resposta
+    inteiro i
+    opcao = 0
+    acertos = 0
+    erros = 0
+    pontos = 0
+    enquanto (opcao != 3){
+      escreva("\n")
+      escreva("quiz jujutsu kaisen ")
+      escreva("\n1 - iniciar quiz")
+      escreva("\n2 - ver regras")
+      escreva("\n3 - sair")
+      escreva(" ")
+      escreva("\nopção: ")
+      leia(opcao)
+      escolha(opcao){
+        caso 1:
+        
+        acertos = 0
+        erros = 0
+        pontos = 0
+
+        
+        para(i = 1; i <= 10; i++){
+          escolha(i){
+            caso 1:
+            escreva("\n1)quem e conhecido como o feitieiro mais forte")
+            escreva("\na)sukuna")
+            escreva("\nb)gojo")
+            escreva("\nc)megumi")
+            escreva("\nd)nanami")
+            escreva("\nresposta: ")
+            leia(resposta)
+            se(resposta == "B" ou resposta == "b"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao
+            {
+            escreva("errado!\n")
+            erros = erros + 1
+            }
+            pare
+            caso 2:
+            escreva("\n2)o nome do protagonista")
+            escreva("\na)yuji")
+            escreva("\nb)gojo")
+            escreva("\nc)sukuna")
+            escreva("\nd)toji")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "A" ou resposta == "a"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 3:
+            escreva("\n3)qual maldicao vive dentro do yuji?")
+            escreva("\na)infinito")
+            escreva("\nb)mahoraga")
+            escreva("\nc)sukuna")
+            escreva("\nd)mahito")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "C" ou resposta == "c"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos +10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 4:
+            escreva("\n4)qual e a tecnica usado por megumi?")
+            escreva("\na)infinito")
+            escreva("\nb)dez sombras")
+            escreva("\nc)fala amaldicoado")
+            escreva("\nd)cruseiro do sul")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "B" ou resposta == "b"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 5:
+            escreva("\n5)sukuna tinha quantos braços")
+            escreva("\na)3 braços")
+            escreva("\nb)6 braços")
+            escreva("\nc)2 braços")
+            escreva("\nd)4 braços")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "D" ou resposta == "d"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 6 :
+            escreva("\n6)o panda tem tem quantas formas")
+            escreva("\na)3 formas")
+            escreva("\nb)2 formas")
+            escreva("\nc)4 formas")
+            escreva("\nd)5 formas")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "A" ou resposta == "a"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 7:
+            escreva("\n7)quem invoca a rika")
+            escreva("\na)megumi")
+            escreva("\nb)mahito")
+            escreva("\nc)yuta")
+            escreva("\nd)mahoraga")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "C" ou resposta == "c"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 8:
+            escreva("\n8)quem pertence ao clã zenim?")
+            escreva("\na)gojo")
+            escreva("\nb)mahito")
+            escreva("\nc)yuji")
+            escreva("\nd)maki")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "D" ou resposta == "d"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+            }
+            pare
+            caso 9:
+            escreva("\n9)quem eliminou o clã zenim?")
+            escreva("\na)maki")
+            escreva("\nb)yuta")
+            escreva("\nc)gojo")
+            escreva("\nd)toji")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "A" ou resposta == "a"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1             
+            }
+            pare
+            caso 10:
+            escreva("\n10)no universo de jujutsu kaisen como são chamados aqueles que não tem energia almadiçoada?")
+            escreva("\na)restrição congenita")
+            escreva("\nb)restrição celestial")
+            escreva("\nc)voto vincolado")
+            escreva("\nd)maldição zero")
+            escreva("\nresposta:")
+            leia(resposta)
+            se(resposta == "B" ou resposta == "b"){
+              escreva("correto!\n")
+              acertos = acertos + 1
+              pontos = pontos + 10
+            }
+            senao{
+              escreva("errado!\n")
+              erros = erros + 1
+           }
+           pare
+          }// fecha escolha(i)
+         } // fecha para
+          escreva("\nresultado\n")
+          escreva("acertos:", acertos, "\n")
+          escreva("erros:", erros, "\n")
+          escreva("pontuação final:", pontos, "\n")
+          se(pontos == 100){
+            escreva("voce é um mestre jujutsu!\n")
+          }senao{
+            se(pontos >= 50 e pontos < 100){
+             escreva("voce é um feiticeiro jujutsu")
+            }senao
+            se(pontos < 50){
+              escreva("vai assistir o anime")
+              
+            }
+            
+          }
+          pare
+          
+          caso 2:
+          escreva("\n regras\n")
+          escreva("\n1 - o quiz possui 10 perguntas.\n")
+          escreva("\n2 - cada pergunta vale 10 pontos.\n")
+          escreva("\n3 - responda usando a, b, c, d.\n")
+          escreva("\n4 - ao final sera exibido sua pontuação.\n")
+          pare
+          caso 3:
+          escreva("\nencerrando o programa.\n")
+          pare
+        }
+        }
+      }
+    }
+
+  }
+}
